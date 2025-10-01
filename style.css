@@ -1,0 +1,19 @@
+#skills {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+}
+
+.skills-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.skill {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
